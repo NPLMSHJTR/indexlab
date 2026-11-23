@@ -1,0 +1,12 @@
+indexlab-run/
+.probe/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.ruff_cache/
+.mypy_cache/
+*.db
+node_modules/
